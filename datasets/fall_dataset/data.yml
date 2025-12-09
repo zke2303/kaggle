@@ -1,0 +1,10 @@
+path: /home/zhangke/user/fall_detector/ultralytics/datasets/fall_dataset
+
+train: images/train
+val: images/val
+
+nc: 2
+
+names:
+  0: Any
+  1: Fallen
